@@ -1,0 +1,11 @@
+German Shepherd,Max,5,https://placedog.net/400/300?id=3
+Labrador,Bella,4,https://placedog.net/400/300?id=4
+Beagle,Charlie,1,https://placedog.net/400/300?id=5
+Poodle,Luna,4,https://placedog.net/400/300?id=6
+Bulldog,Rex,6,https://placedog.net/400/300?id=7
+Husky,Milo,2,https://placedog.net/400/300?id=8
+Golden Retriever,Daisy,4,https://placedog.net/400/300?id=9
+Beagle,Rocky,1,https://placedog.net/400/300?id=10
+Doberman,Hades,10,https://etc
+Doberman,Max,5,https://dobby
+Doberman,Rex,4,https://rex
